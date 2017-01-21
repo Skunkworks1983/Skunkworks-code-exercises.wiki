@@ -8,6 +8,6 @@ The approximate order that you should approach these topics if you're learning C
 * [[Type]]
 * [[Variable]]
 * [[Function]]
+* [[Compiler]]
 * [[Declaration]]
 * [[Definition]]
-* [[Compiler]]
