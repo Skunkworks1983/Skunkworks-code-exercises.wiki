@@ -2,7 +2,7 @@
 Declaration is how programmers state that things exist in their programs. They tell the [[compiler]] how data should be organized in [[memory]] and provide programmers with a record of the resources at their disposal. [[Variables|Variable]], [[functions|Function]], and [[classes|Class]] all need to be declared before they can be used, and they only exist in the same [[scope]] as they were declared in. Declaration only makes something exist; for it to have any meaning (i.e. a value), it must be [[defined|Definition]].
 
 # Variables
-When declaring a variable, the programmer needs to provide a [[type]] and a name.
+When declaring a variable, the programmer needs to provide a [[type]] followed by a name.
 ```c++
 // Declares a variable called "foo", which can hold an integer.
 int foo;
