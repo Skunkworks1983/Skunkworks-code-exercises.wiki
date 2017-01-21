@@ -6,7 +6,7 @@ C++ has several types built in, which are as follows:
  * `int`: an integer
  * `float`: a [floating point](https://en.wikipedia.org/wiki/Floating_point) number (i.e. supports real numbers, not just integers)
  * `double`: a more precise floating point number
- * `boolean`: either true (1) or false (0); essentially a single bit of information
+ * `bool`: a boolean value, meaning either true (1) or false (0); essentially a single bit of information
  * `void`: the no-type type; used either to indicate a lack of data or to force the programmer to [[cast]] data before using it
 
 These types are called the primitive types. Types can also be [[user-defined|Class]] collections of other types.
