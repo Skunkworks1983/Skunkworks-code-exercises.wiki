@@ -47,7 +47,7 @@ bool isGreaterThan5(float num) // This is the signature again so the compiler kn
 // return anything in the body
 int add(int x, int y)
 {
-    x + y;
+    x + y; // This doesn't do anything because we don't use the result
 }
 ```
 
