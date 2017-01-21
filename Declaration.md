@@ -12,7 +12,7 @@ ExampleClass* bar;
 ```
 
 # Functions
-Function declarations must provide what called a "function prototype" (you may also hear "function signature" or "function interface"). A function prototype has all the information necessary to [[call a function|Function Call]]: the function's name, its inputs (also called "arguments" or "parameters"), and the type of its output (it's "[[return]] type"), but no information about how the function works.
+Function declarations must provide what is called a "function prototype" (you may also hear "function signature" or "function interface"). A function prototype has all the information necessary to [[call a function|Function Call]]: the function's name, its inputs (also called "arguments" or "parameters"), and the type of its output (it's "[[return]] type"), but no information about how the function works.
 ```c++
 // Declares a function named "func" which takes a floating point number called "f" and a pointer to an ExampleClass
 // called "example" as inputs, and returns a boolean as an output.
