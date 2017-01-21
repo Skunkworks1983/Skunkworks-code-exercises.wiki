@@ -1,0 +1,46 @@
+# Overview
+A function is a way to reuse or generalize a set of instructions. It can take a number of inputs, perform some operations, and [[return]] an output. A function can be run by [[calling|Function Call]] it. A function has two main parts:
+* function signature (also called a "prototype" or "interface"): this contains all of the information you need to correctly call the function, and is set by the programmer at [[declaration]]
+* function body: this contains the code that is run when the function is called, and is set by the programmer at [[definition]]
+
+# Signature
+The signature is like a contract that explains to callers what to expect when calling the function. The signature is made up of three parts:
+* name (or "identifier"): a way to refer to the function; set at declaration and used when defining and calling the function
+* return [[type]]: the data type of the values that the function can output
+* argument list (or "parameter list"): the list of inputs, called "arguments" or "parameters", taken by the function
+
+A function's arguments are [[variables|Variable]] that only exist within the function. The argument list in the function signature acts as their declaration, and they are defined when the function is called.
+```c++
+// Function signatures have the following format: returrntype name(argument, argument, argument);
+// This function returns booleans, is named "isGreaterThan5", and takes a floating point number named "num" as an argument
+bool isGreaterThan5(float num);
+
+// This function returns nothing, is called "doSomething", and takes no inputs
+void doSomething();
+
+// This function returns an integer, is called "add", and takes two integers as inputs
+int add(int x, int y);
+```
+
+# Body
+The body contains the behavior of the function. The function's body is enclosed in a [[block]] and has all of the code that will run when the function is called. The function's arguments can be accessed by the names defined in the signature within the body of the function, but stop existing once the function ends. If a function's signature specifies a return type that isn't void, the function must return a piece of data that fits the return type no matter what.
+```c++
+// This function checks if a floating point number is greater than 5, then returns true or false indicating whether or not it is after printing the answer to the screen.
+// Note that no matter what num's value is, the function will return something.
+bool isGreaterThan5(float num) // This part is the signature again so the compiler knows which function we're defining
+{ // The part in here is the body
+    if(num > 5)
+    {
+        printf("Yes!");
+        return true;
+    }
+    else
+    {
+        printf("No!");
+        return false;
+    }
+}
+```
+
+# Further reading
+[Functions](http://www.cplusplus.com/doc/tutorial/functions/)
