@@ -42,6 +42,13 @@ bool isGreaterThan5(float num) // This is the signature again so the compiler kn
         return false;
     }
 }
+
+// This function will cause a compiler error because it has a return type in its signature but doesn't
+// return anything in the body
+int add(int x, int y)
+{
+    printf("borked");
+}
 ```
 
 # Further reading
