@@ -47,7 +47,7 @@ bool isGreaterThan5(float num) // This is the signature again so the compiler kn
 // return anything in the body
 int add(int x, int y)
 {
-    printf("borked");
+    x + y;
 }
 ```
 
