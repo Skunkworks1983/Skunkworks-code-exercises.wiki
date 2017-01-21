@@ -9,4 +9,5 @@ The approximate order that you should approach these topics if you're learning C
 * [[Variable]]
 * [[Function]]
 * [[Declaration]]
+* [[Definition]]
 * [[Compiler]]
