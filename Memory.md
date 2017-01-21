@@ -1,0 +1,5 @@
+# Overview
+Memory is where information involved in running programs is stored. It contains the [[executable instructions|Compiler]] for programs, as well as [[data|Variable]] that the program operates on. Memory is divided into many [[pieces|Word]], each of which is assigned a sequential number that serves as its [[address|Pointer]].
+
+# Further reading
+[Computer memory](https://en.wikipedia.org/wiki/Computer_memory)
