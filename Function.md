@@ -12,7 +12,8 @@ The signature is like a contract that explains to callers what to expect when ca
 A function's arguments are [[variables|Variable]] that only exist within the function. The argument list in the function signature acts as their declaration, and they are defined when the function is called.
 ```c++
 // Function signatures have the following format: returrntype name(argument, argument, argument);
-// This function returns booleans, is named "isGreaterThan5", and takes a floating point number named "num" as an argument
+// This function returns booleans, is named "isGreaterThan5", and takes a floating point number named "num"
+// as an argument
 bool isGreaterThan5(float num);
 
 // This function returns nothing, is called "doSomething", and takes no inputs
@@ -25,9 +26,10 @@ int add(int x, int y);
 # Body
 The body contains the behavior of the function. The function's body is enclosed in a [[block]] and has all of the code that will run when the function is called. The function's arguments can be accessed by the names defined in the signature within the body of the function, but stop existing once the function ends. If a function's signature specifies a return type that isn't void, the function must return a piece of data that fits the return type no matter what.
 ```c++
-// This function checks if a floating point number is greater than 5, then returns true or false indicating whether or not it is after printing the answer to the screen.
+// This function checks if a floating point number is greater than 5, then returns true or false indicating whether
+// or not it is after printing the answer to the screen.
 // Note that no matter what num's value is, the function will return something.
-bool isGreaterThan5(float num) // This part is the signature again so the compiler knows which function we're defining
+bool isGreaterThan5(float num) // This is the signature again so the compiler knows which function we're defining
 { // The part in here is the body
     if(num > 5)
     {
