@@ -41,6 +41,8 @@ bool isGreaterThan5(float num) // This is the signature again so the compiler kn
         printf("No!");
         return false;
     }
+    // If we tried to return something besides true or false here, the compiler would give us an error
+    // because anything that isn't true or false can't have the "bool" type used in the signature
 }
 
 // This function will cause a compiler error because it has a return type in its signature but doesn't
