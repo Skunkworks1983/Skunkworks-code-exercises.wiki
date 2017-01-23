@@ -7,13 +7,13 @@ A function is a way to reuse or generalize a set of instructions. It can take a 
 The signature is like a contract that explains to callers what to expect when calling the function. The signature is made up of three parts:
 * name (or "identifier"): a way to refer to the function; set at declaration and used when defining and calling the function
 * return [[type]]: the data type of the values that the function can output
-* argument list (or "parameter list"): the list of inputs, called "arguments" or "parameters", taken by the function
+* parameter list (or "argument list"): the list of inputs taken by the function
 
-A function's arguments are [[variables|Variable]] that only exist within the function. The argument list in the function signature acts as their declaration, and they are defined when the function is called.
+A function's parameters are [[variables|Variable]] that only exist within the function. The parameter list in the function signature acts as their declaration, and they are defined when the function is called. Technically speaking, "argument" refers to a value passed to a function (i.e. given as input during a call) and "parameter" refers to a variable declared in the function signature that contains an argument, but the terms are often used interchangeably.
 ```c++
-// Function signatures have the following format: returrntype name(argument, argument, argument);
-// This function returns booleans, is named "isGreaterThan5", and takes a floating point number named "num"
-// as an argument
+// Function signatures have the following format: returrntype name(parametertype parametername, ...);
+// This function returns booleans, is named "isGreaterThan5", and takes a floating point number
+// as an argument through the parameter "num"
 bool isGreaterThan5(float num);
 
 // This function returns nothing, is called "doSomething", and takes no inputs
@@ -24,7 +24,7 @@ int add(int x, int y);
 ```
 
 # Body
-The body contains the behavior of the function. The function's body is enclosed in a [[block]] and has all of the code that will run when the function is called. The function's arguments can be accessed by the names defined in the signature within the body of the function, but [[stop existing once the function ends|Scope]]. If a function's signature specifies a return type that isn't void, the function must return a piece of data that fits the return type no matter what.
+The body contains the behavior of the function. The function's body is enclosed in a [[block]] and has all of the code that will run when the function is called. The function's arguments can be accessed by the names defined in the signature within the body of the function, but these names [[stop existing once the function ends|Scope]]. If a function's signature specifies a return type that isn't void, the function must return a piece of data that fits the return type no matter what.
 ```c++
 // This function checks if a floating point number is greater than 5, then returns true or false indicating whether
 // or not it is after printing the answer to the screen.
