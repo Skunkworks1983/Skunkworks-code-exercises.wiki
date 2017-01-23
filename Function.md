@@ -1,5 +1,5 @@
 # Overview
-A function is a way to reuse or generalize a set of instructions. It can take a number of inputs, perform some operations, and [[return]] an output. A function can be run by [[calling|Function Call]] it. A function has two main parts:
+A function is a way to reuse or generalize a set of instructions; it's a way to run the same piece of code in multiple places without rewriting it over and over. It can take a number of inputs, perform some operations, and [[return]] an output. A function can be run by [[calling|Function Call]] it. A function has two main parts:
 * function signature (also called a "prototype" or "interface"): this contains all of the information you need to correctly call the function, and is set by the programmer at [[declaration]]
 * function body: this contains the code that is run when the function is called, and is set by the programmer at [[definition]]
 
