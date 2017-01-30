@@ -11,3 +11,4 @@ The approximate order that you should approach these topics if you're learning C
 * [[Compiler]]
 * [[Declaration]]
 * [[Definition]]
+* [[Data structure]]
