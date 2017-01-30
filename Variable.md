@@ -8,4 +8,4 @@ A variable is a container for data that exists in [[memory]]. It allows a progra
 Name and type are set by the programmer and address is set by the compiler at [[declaration]]; value is set by the programmer at [[definition]].
 
 #Further reading
-[Variables](http://www.cplusplus.com/doc/tutorial/variables/)
+[Variables (Cplusplus.com)](http://www.cplusplus.com/doc/tutorial/variables/)
