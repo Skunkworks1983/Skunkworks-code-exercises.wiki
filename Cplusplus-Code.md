@@ -10,4 +10,4 @@ int main(int argc, char** argv)
 }
 ```
 # Further reading
-[C++](https://en.wikipedia.org/wiki/C%2B%2B)
+[C++ (Wikipedia)](https://en.wikipedia.org/wiki/C%2B%2B)
