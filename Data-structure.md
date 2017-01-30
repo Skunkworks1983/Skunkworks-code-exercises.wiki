@@ -1,0 +1,13 @@
+# Overview
+A data structure is an [[abstract|Abstraction]] term for a way of organizing multiple pieces of data. Choosing the correct data structure for the situation is an important part of writing efficient programs. The use of different types of data structures affects the amount of [[memory]] required to store the same amount of information, and the amount of operations required to do the same amount of work. Some types of data structures are also [[data types|Type]], but generally, data structures and data types are distinct ideas. Most data structures are [[generic|Template]]--that is, they are blind to the type of data that they contain.
+
+Some examples of data structures include:
+ * [[Arrays|Array]]
+ * [[Trees|Tree]]
+ * [[Stacks|Stack (data structure)]]
+ * [[Maps/dictionaries|Map]]
+ * [[Structs|Struct]]
+ * [[Classes|Class]]
+
+# Further reading
+[Data structure (Wikipedia)](https://en.wikipedia.org/wiki/Data_structure)
