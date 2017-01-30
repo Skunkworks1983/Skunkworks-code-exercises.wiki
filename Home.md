@@ -7,6 +7,7 @@ The approximate order that you should approach these topics if you're learning C
 * [[Memory]]
 * [[Type]]
 * [[Variable]]
+* [[Control flow]]
 * [[Function]]
 * [[Compiler]]
 * [[Declaration]]
