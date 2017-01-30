@@ -49,6 +49,6 @@ class ExampleClass
 ```
 
 # Further reading
-[What is the difference between a declaration and a definition?](http://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
+[What is the difference between a declaration and a definition? (Stack Overflow)](http://stackoverflow.com/questions/1410563/what-is-the-difference-between-a-definition-and-a-declaration)
 
-[Declarations and Definitions](https://msdn.microsoft.com/en-us/library/0e5kx78b.aspx)
+[Declarations and Definitions (Microsoft C++ Language Reference)](https://msdn.microsoft.com/en-us/library/0e5kx78b.aspx)
