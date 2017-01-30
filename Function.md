@@ -54,4 +54,4 @@ int add(int x, int y)
 ```
 
 # Further reading
-[Functions](http://www.cplusplus.com/doc/tutorial/functions/)
+[Functions (Cplusplus.com)](http://www.cplusplus.com/doc/tutorial/functions/)
