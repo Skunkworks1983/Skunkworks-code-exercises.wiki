@@ -1,8 +1,8 @@
 # Overview
-Definition is when user-created things are given values by the programmer. Anything that is [[declared|Declaration]] must be defined before it can be referenced (although it is possible to combine a declaration and a definition into a single statement).
+Definition is when user-created things are given values by the programmer. Anything that is [[declared|Declaration]] must be defined before it can be [[evaluated|Evaluation]] (although it is possible to combine a declaration and a definition into a single statement).
 
 # Variables
-[[Variables|Variable]] are defined by assigning a value of the correct [[type]] to them; this is most often done using the assignment-equals ("=") operator. The first time this is done for a certain variable is called the "initialization" of the variable. When a variable is assigned a value, it stores the given value at its [[address|Pointer]] in [[memory]]. The variable will [[evaluate|Evaluation]] to its assigned value until its assigned value changes or it stops existing (i.e. goes out of [[scope]]).
+[[Variables|Variable]] are defined by assigning a value of the correct [[type]] to them; this is most often done using the assignment-equals ("=") operator. The first time this is done for a certain variable is called the "initialization" of the variable. When a variable is assigned a value, it stores the given value at its [[address|Pointer]] in [[memory]]. The variable will evaluate to its assigned value until its assigned value changes or it stops existing (i.e. goes out of [[scope]]).
 
 ```c++
 // This declares an integer called "a", then defines it as 1. "a" can only be defined after it is declared.
