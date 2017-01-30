@@ -7,6 +7,7 @@ The control flow statements in C++ are:
  * [[For loops|For loop]]
  * [[Switch statements|Switch statement]]
  * [[Break/continue]]
+ * [[Return]]
 
 # Further reading
 [Statements and flow control (Cplusplus.com)](http://www.cplusplus.com/doc/tutorial/control/)
