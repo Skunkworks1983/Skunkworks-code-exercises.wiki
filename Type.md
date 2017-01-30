@@ -12,4 +12,4 @@ C++ has several types built in, which are as follows:
 These types are called the primitive types. Types can also be [[user-defined|Class]] collections of other types.
 
 # Further reading
-[Fundamental types](http://en.cppreference.com/w/cpp/language/types)
+[Fundamental types (Cppreference.com)](http://en.cppreference.com/w/cpp/language/types)
