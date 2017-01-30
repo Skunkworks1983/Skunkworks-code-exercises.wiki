@@ -27,4 +27,4 @@ class ExampleClass;
 ```
 
 #Further reading
-[Declaration (computer programming)](https://en.wikipedia.org/wiki/Declaration_(computer_programming))
+[Declaration (computer programming) (Wikipedia)](https://en.wikipedia.org/wiki/Declaration_(computer_programming))
