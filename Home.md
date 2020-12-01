@@ -3,6 +3,7 @@ This is a quick-reference guide for C++ terminology that you'll need to know. It
 
 The approximate order that you should approach these topics if you're learning C++ is as follows:
 
+* [[Abstraction]]
 * [[C++ Code|Cplusplus Code]]
 * [[Memory]]
 * [[Type]]
