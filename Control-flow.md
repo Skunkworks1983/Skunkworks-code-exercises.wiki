@@ -1,7 +1,7 @@
 # Overview
 [[C++ code|Cplusplus code]] generally executes line by line from top to bottom, but the language provides ways to dynamically change the order that instructions are executed in; these are called "control flow statements" (or "flow control statements"). Control flow statements allow programs to make decisions and change their behavior accordingly.
 
-The control flow statements in C++ are:
+The control flow statements in Java are:
  * [[If/else statements|If statement]]
  * [[While loops|While loop]]
  * [[For loops|For loop]]
@@ -10,4 +10,4 @@ The control flow statements in C++ are:
  * [[Return]]
 
 # Further reading
-[Statements and flow control (Cplusplus.com)](http://www.cplusplus.com/doc/tutorial/control/)
+[Statements and flow control (oracle.com)](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/flow.html)
