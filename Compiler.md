@@ -1,5 +1,5 @@
 # Overview
-A compiler is a program which translates human-readable code into equivalent machine-readable code. It checks the code for errors, figures out how [[memory]] should be organized in the program, and converts the code into a format that a CPU can run. For C++, compilation transforms [[header files]] and [[source files]] into object (\*.o) files. The compiler that we use includes a linker, which can create executable (no extension or \*.exe) files, [[static librar y]] (\*.a) files, and [[dynamic library]] (\*.so or \*.dll) files by assembling one or more object files together. The process of compiling and linking is collectively called "building".
+A compiler is a program which translates human-readable code into equivalent machine-readable code. It checks the code for errors, figures out how [[memory]] should be organized in the program, and converts the code into a format that a Virtual Machine can run. For Java, compilation transforms [[source files]] into bytecode (\*.java or \*.jar) files. The compiler is generally run by build software (gradle) that automatically downloads other software that we are using and then compiles the the code into a the appropriate files for the Virtual Machine to run.  The process of downloading, compiling, and arranging into jar files is collectively called "building".
 
 # Further reading
-[GNU Compiler Collection (Wikipedia)](https://en.wikipedia.org/wiki/GNU_Compiler_Collection)
+[gradle (Wikipedia)](https://en.wikipedia.org/wiki/Gradle)
