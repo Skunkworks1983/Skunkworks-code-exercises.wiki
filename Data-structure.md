@@ -3,6 +3,7 @@ A data structure is an [[abstract|Abstraction]] term for a way of organizing mul
 
 Some examples of data structures include:
  * [[Arrays|Array]]
+ * [[Lists|Lists]]
  * [[Trees|Tree]]
  * [[Stacks|Stack (data structure)]]
  * [[Maps/dictionaries|Map]]
