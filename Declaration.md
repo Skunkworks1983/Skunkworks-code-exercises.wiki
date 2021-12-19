@@ -29,5 +29,5 @@ A class declaration simply states that there is a class with a certain name with
 class ExampleClass;
 ```
 
-#Further reading
+# Further reading
 [Declaration (computer programming) (Wikipedia)](https://en.wikipedia.org/wiki/Declaration_(computer_programming))
