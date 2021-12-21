@@ -26,4 +26,10 @@ boolean isGreaterThan5(float num)
 boolean answer = isGreaterThan5(1);
 // This makes the function run again with the "num" parameter set to 6, causing the function to return true instead
 answer = isGreaterThan5(6);
+// These will cause compile errors because isGreaterThan5() can only take one parameter of type float
+answer = isGreaterThan5("2");
+answer = isGreaterThan5();
+answer = isGreaterThan5(1, 2);
+// This will cause a compile error because isGreaterThan5() only returns booleans
+int x = isGreaterThan5(4);
 ```
