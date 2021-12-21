@@ -17,4 +17,4 @@ boolean aBoolean = true;
 String aString = "this is a string of characters.";
 ```
 
-Literals can be used on the right-hand side of an [[assignment operation|Definition]] (as the value to be assigned), but not on the left-hand side because a literal is not a [[variable|Definition#Variables]] itself.
+Literals can be used on the right-hand side of an [[assignment operation|Definition#Variables]] (as the value to be assigned), but not on the left-hand side because a literal is not a [[variable]] itself.
