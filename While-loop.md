@@ -16,3 +16,5 @@ while(checkConditional())
     System.out.println("This statement will get printed over and over until checkConditional() returns false");
 }
 ```
+# Further reading
+[The while and do-while Statements (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/while.html)
