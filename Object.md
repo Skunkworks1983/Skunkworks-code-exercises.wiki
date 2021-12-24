@@ -26,3 +26,6 @@ int exampleObjectX = exampleObject.getX();
 // This will cause a compile error because the x member variable in Example is private
 exampleObjectX = exampleObject.x;
 ```
+
+# Further reading
+[What Is an Object? (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/concepts/object.html)
