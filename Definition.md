@@ -20,20 +20,20 @@ a = add(1, 2); // If add() is a function that adds two integers together, a will
 ```
 
 # Functions
-[[Functions|Function]] are defined by giving them a body. The body needs to be preceded by the function prototype for the [[compiler]] to know which function is being defined. A function must be defined in order to be [[called|Function Call]], but only the declaration needs to happen chronologically before any calls.
+[[Functions|Function]] are defined by giving them a body. The body needs to be preceded by the function prototype for the [[compiler]] to know which function is being defined. A function must be defined in order to be [[called|Function Call]], but only the declaration needs to happen chronologically before any [[calls|Function call]].
 
 ```c++
 // This declares a function called "add", then defines it.
 int add(int x, int y); // This is a declaration
 
-int add(int x, int y) // This is a definition, although it add() hadn't already been declared,
+int add(int x, int y) // This is a definition, although if add() hadn't already been declared,
 {                     // it would also be a declaration
     return x + y;
 }
 ```
 
 # Classes
-[[Classes|Class]] are defined by declaring all of their [[member variables|Variable#Member variables]] and [[methods|Method]] inside of a [[block]]. A class definition says what data all instances of the class have. Class definitions don't necessarily need to define all members and methods, but they can, and the members and methods must be defined [[at some point|Source File]].
+[[Classes|Class]] are defined by declaring all of their [[member variables|Variable#Member variables]] and [[methods|Method]] inside of a [[block]]. A class definition says what data all instances of the class have. In C++, [[class definitions|Class#Definition]] don't necessarily need to define all members and methods, but they can, and the [[members|Variable#Member variables]] and [[methods|Function]] must be defined [[at some point|Source File]]. In Java, [[class definitions|Class#Definition]] must contain [[declarations|Declaration]] of all [[member variables|Variable#Member variables]] and definitions of all [[methods|Function]].
 
 ```c++
 // This defines a class called "ExampleClass", which contains an integer called "a", a constructor,
