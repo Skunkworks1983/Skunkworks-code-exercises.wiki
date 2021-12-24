@@ -1,5 +1,5 @@
 # Overview
-[[Java Code|Java Code]] generally executes line by line from top to bottom, but the language provides ways to dynamically change the order that instructions are executed in; these are called "control flow statements" (or "flow control statements"). Control flow statements allow programs to make decisions and change their behavior accordingly.
+[[C++ code|Cplusplus code]] and [[Java code]] generally executes line by line from top to bottom, but the languages provide ways to dynamically change the order that instructions are executed in; these are called "control flow statements" (or "flow control statements"). Control flow statements allow programs to make decisions and change their behavior accordingly.
 
 The control flow statements in Java are:
  * [[If/else statements|If-else statement]]
@@ -10,4 +10,4 @@ The control flow statements in Java are:
  * [[Return]]
 
 # Further reading
-[Statements and flow control (oracle.com)](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/flow.html)
+[Control Flow Statements (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/flow.html)
