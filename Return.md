@@ -30,7 +30,7 @@ double clampNumber(double number, double minimum, double maximum)
 // the return value
 double result = clampNumber(0, -1, 1);
 
-// This function prints something is skipPrinting is false, or does nothing is skipPrinting is true
+// This function prints something if skipPrinting is false, or does nothing if skipPrinting is true
 void doNothing(boolean skipPrinting)
 {
     if(skipPrinting)
@@ -43,7 +43,7 @@ void doNothing(boolean skipPrinting)
     System.out.println("nothing accomplished");
 }
 ```
-If a function does not have the void [[return type|Function#Signature]], then the function must end by returning a value of the right [[type]] no matter what.
+If a function does not have the void [[return type|Function#Signature]], then the function must end by returning a value of the right [[type]] no matter what. 
 ```java
 // Java/C++
 // This function will cause a compile error because it doesn't always return something
@@ -55,7 +55,7 @@ int add(int x, int y)
     }
     // The only return statement is inside an if statement, so if the condition in the if statement
     // is false, then there's a way the function can reach the end without hitting a return statement.
-    // Because add() says that it returns int in its signature, this is illegal.
+    // Because add() says that it returns an int in its signature, this is illegal.
 }
 ```
 
