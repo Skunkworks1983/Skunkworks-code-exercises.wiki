@@ -30,3 +30,6 @@ public class Example
     }
 }
 ```
+
+# Further reading
+[What Is A Class? (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/concepts/class.html)
