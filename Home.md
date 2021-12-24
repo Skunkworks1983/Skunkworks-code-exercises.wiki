@@ -4,7 +4,7 @@ This is a quick-reference guide for Java terminology that you'll need to know. I
 The approximate order that you should approach these topics if you're learning Java is as follows:
 
 * [[Abstraction]]
-* [[C++ Code|Cplusplus Code]]
+* [[Java code]]
 * [[Memory]]
 * [[Type]]
 * [[Variable]]
