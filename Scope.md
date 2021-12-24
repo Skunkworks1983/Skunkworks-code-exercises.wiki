@@ -19,7 +19,7 @@ Each [[block]] has its own scope. Things that are declared within a [[block]] ex
     // Because the previous y no longer exists, we can declare another y that's unrelated to the first
     String y = "the old y is gone";
 
-    // We can also declare a variable in one scope and then define it in another
+    // We can also declare a variable in one scope and then define it in a deeper scope
     int z;
     if(x == 1)
     {
