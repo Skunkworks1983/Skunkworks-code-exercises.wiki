@@ -1,5 +1,5 @@
 # Overview
-A literal is a value that is literally written into the code. Literals allow programmers to explicitly specify a value for something in their code. [[Setting|Definition#Variables]] a variable to a literal value is sometimes called "hard-coding" it. Literals have different [[data types|Type]]; the following sample code shows what assigning literals of several common [[types|Type]] to appropriate variables looks like.
+A literal is a value that is literally written into the code. Literals allow programmers to explicitly specify a value for something in their code. [[Setting|Definition#Variables]] a [[variable]] to a literal value is sometimes called "hard-coding" it. Literals have different [[data types|Type]]; the following sample code shows what assigning literals of several common [[types|Type]] to appropriate [[variables|Variable]] looks like.
 
 ```java
 // Java
