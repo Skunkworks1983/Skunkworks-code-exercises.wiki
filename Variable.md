@@ -22,7 +22,7 @@ void doNothing()
 ```
 
 ## Member variables
-Member variables are created in the [[scope]] of a [[class]]. They allow all [[objects|Object]] that are instances of the [[class]] to store the same types of information, organized in the same way. Member variables have the same names and [[data types|Type]] in every instance of a [[class]], but they have different [[addresses|Pointer]] and values. However, member variables can also be [[declared|Declaration]] as `static`, which makes them belong to the [[class]] instead of to [[objects|Object]]; this means that there is only one [[address|Pointer]] and value for a static member variable in the whole program.
+Member variables are created in the [[scope]] of a [[class]]. They allow all [[objects|Object]] that are instances of the [[class]] to store the same types of information, organized in the same way. Member variables have the same names and [[data types|Type]] in every instance of a [[class]], but they have different [[addresses|Pointer]] and values. However, member variables can also be [[declared|Declaration]] as [[static|Scope#Static]], which makes them belong to the [[class]] instead of to [[objects|Object]]; this means that there is only one [[address|Pointer]] and value for a static member variable in the whole program.
 
 ```java
 // Java/C++
