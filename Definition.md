@@ -33,7 +33,7 @@ int add(int x, int y) // This is a definition, although if add() hadn't already 
 ```
 
 # Classes
-[[Classes|Class]] are defined by declaring all of their [[member variables|Variable#Member variables]] and [[methods|Method]] inside of a [[block]]. A class definition says what data all instances of the class have. In C++, [[class definitions|Class#Definition]] don't necessarily need to define all members and methods, but they can, and the [[members|Variable#Member variables]] and [[methods|Function]] must be defined [[at some point|Source File]]. In Java, [[class definitions|Class#Definition]] must contain [[declarations|Declaration]] of all [[member variables|Variable#Member variables]] and definitions of all [[methods|Function]].
+[[Classes|Class]] are defined by declaring all of their [[member variables|Variable#Member variables]] and [[methods|Method]] inside of a [[block]]. A class definition says what data all instances of the class have. In C++, [[class definitions|Class#Definition]] don't necessarily need to define all [[members|Variable#Member variable]] and [[methods|Method]], but they can, and the [[members|Variable#Member variables]] and [[methods|Method]] must be defined [[at some point|Source File]]. In Java, [[class definitions|Class#Definition]] must contain [[declarations|Declaration]] of all [[member variables|Variable#Member variables]] and definitions of all [[methods|Method]].
 
 ```c++
 // This defines a class called "ExampleClass", which contains an integer called "a", a constructor,
