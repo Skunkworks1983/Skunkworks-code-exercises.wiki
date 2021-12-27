@@ -9,7 +9,7 @@ C++ and Java have several types built in, of which the following are the most co
  * `bool` (C++) or `boolean` (Java): a boolean value, meaning either true (1) or false (0); essentially a single bit of information
  * `void`: the no-type type; used either to indicate a lack of data or to force the programmer to [[cast]] data before using it
 
-These types are called "primitive types" because they are simple: a piece of data of a primitive type represents a single value with no behavior. Types can also be [[user-defined|Class]] collections of data of other types.
+These types are called "primitive types" because they are simple: a piece of data of a primitive type represents a single value with no behavior of its own. Types can also be [[user-defined|Class]] collections of data of other types.
 
 # Further reading
 [Fundamental types (Cppreference.com)](http://en.cppreference.com/w/cpp/language/types)
