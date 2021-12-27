@@ -33,7 +33,7 @@ The body contains the behavior of the function. The function's body is enclosed 
 // Note that no matter what num's value is, the function will return something.
 bool isGreaterThan5(float num) // This is the signature again so the compiler knows which function we're defining
 { // The part in here is the body
-    if(num > 5)
+    if(num > 5) // This is the num from the signature, whose value will be set each time the function is called
     {
         printf("Yes!");
         return true;
