@@ -6,7 +6,8 @@ Comments are non-code text in a code file. Any text in a comment is not [[compil
 String notAComment = "this part of the line is not a comment and will be compiled"; // but this part is a comment
 // String comment = "there's code on this line, but it's commented out";
 /*
-* This is a block comment.
-* It spans multiple lines.
+* This is a block comment. It spans multiple lines.
+* The asterisks at the start of each line aren't required, but they help make it clear that all of this is
+* still inside the block comment.
 */
 ```
