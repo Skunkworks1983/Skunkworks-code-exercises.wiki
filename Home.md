@@ -6,6 +6,7 @@ The approximate order that you should approach these topics if you're learning J
 * [[Abstraction]]
 * [[Java code]]
 * [[Memory]]
+* [[Comment]]
 * [[Type]]
 * [[Variable]]
 * [[Function]]
