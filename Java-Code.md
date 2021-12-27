@@ -3,6 +3,7 @@ Java is a high-level, class-based, object-oriented programming language that is 
 Java looks like:
 
 ```java
+// This is a basic Java program that will write "Hello Java" on the screen when it runs
 class Simple{  
     public static void main(String args[]){  
         System.out.println("Hello Java");  
