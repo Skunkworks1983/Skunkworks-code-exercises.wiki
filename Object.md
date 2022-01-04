@@ -1,5 +1,5 @@
 # Overview
-An object is a single instance of a [[class]]. A class is a [[data type|Type]], and an object is a single piece of data of that type. Objects are created using the [[new]] keyword, and [[variables|variable]] can store objects if their [[data types|Type]] match. Objects contain all of the [[member variables|Variable#Member variables]] and [[methods|Method]] that their [[class definition|Class#Definition]] says, and the public ones can be accessed by using the dot operator (`.`) on the object.
+An object is a single instance of a [[class]]. A class is a [[data type|Type]], and an object is a single piece of data of that type. Objects are created using the [[new]] [[keyword]], and [[variables|variable]] can store objects if their [[data types|Type]] match. Objects contain all of the [[member variables|Variable#Member variables]] and [[methods|Method]] that their [[class definition|Class#Definition]] says, and the public ones can be accessed by using the dot [[operator]] (`.`) on the object.
 
 ```java
 // Java
