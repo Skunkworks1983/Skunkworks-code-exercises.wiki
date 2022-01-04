@@ -8,7 +8,7 @@ To [[declare|Declaration#Variables]] an array that contains values of a certain 
 // Declare an array of integers called "arr"
 int[] arr;
 ```
-To [[define|Definition#Variables]] an array, use the [[new]] [[keyword]] on the desired [[type]] and specify the size of the array in square brackets. Each index of the array can then be accessed by using the square bracket [[operator]] on the array. Alternatively, an array initialzer can be used instead. Array initializers are comma-separated lists of values enclosed in curly brackets that can be used as a shortcut for [[defining|Definition]] arrays with specific starting values.
+To [[define|Definition#Variables]] an array, use the [[new]] [[keyword]] on the desired [[type]] and specify the size of the array in square brackets. Each index of the array can then be accessed by using the square bracket [[operator]] on the array. Alternatively, an array initializer can be used instead. Array initializers are comma-separated lists of values enclosed in curly brackets that can be used as a shortcut for [[defining|Definition]] arrays with specific starting values.
 ```java
 // Java
 // Declare and define an array of integers called "arr1" that has three indices
