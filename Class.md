@@ -67,6 +67,17 @@ example.ConstructorExample(); // Can't call a constructor on an object
 example = ConstructorExample(); // Have to use the new keyword
 ConstructorExample.ConstructorExample(); // Constructors aren't static
 ```
+```java
+// Java
+public class DefaultConstructorExample
+{
+    public int x = 1;
+}
+// Even though DefaultConstructorExample doesn't define a constructor of its own, the default
+// constructor for it still exists
+DefaultConstructorExample example = new DefaultConstructorExample();
+System.out.println(example.x); // This will print "1"
+```
 
 # Further reading
 [What Is a Class? (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/concepts/class.html)
