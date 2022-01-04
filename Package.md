@@ -1,5 +1,5 @@
 # Overview
-Packages are how [[classes|Class]] in Java are organized. In a Java project, each directory that contains source code files is a package. Each code file is part of exactly one package, which is determined by which directory the file is in. [[Classes|Class]] are similarly part of a package, which is the package that the file containing the [[class definition|Class#Definition]] is in. Packages can contain other packages. We can access the contents of a package in code by using its name followed by a period, just like with [[classes|Class]] and [[objects|Object]].
+Packages are how [[classes|Class]] in Java are organized. In a Java project, each directory that contains [[source code|Java Code]] files is a package. Each code file is part of exactly one package, which is determined by which directory the file is in. [[Classes|Class]] are similarly part of a package, which is the package that the file containing the [[class definition|Class#Definition]] is in. Packages can contain other packages. We can access the contents of a package in code by using its name followed by a period, just like with [[classes|Class]] and [[objects|Object]].
 ```java
 // Java
 // This makes the code in this file belong to the package "example". This also means that the file
