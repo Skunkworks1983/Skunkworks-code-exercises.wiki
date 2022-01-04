@@ -21,7 +21,7 @@ new Thing();
 ```
 
 # Package paths
-When a package is contained inside another package, we need to go through the outer package using the dot [[operator]] to get to the inner package, which we can again use the dot [[operator]] on to access its contents. The list of packages that you have to go through to find a certain [[class]] is called that [[class's|Class]] "package path." The package path is what we use in package and [[import]] statements at the start of files.
+When a package is contained inside another package, we need to go through the outer package using the dot [[operator]] to get to the inner package, which we can again use the dot [[operator]] on to access its contents. The list of packages that you have to go through this way in order to find a certain [[class]] is called that [[class's|Class]] "package path." The package path is what we use in package and [[import]] statements at the start of files.
 ```java
 // Java
 // This makes the code in this file belong to the package "a.b.c", which should similarly be in a 
