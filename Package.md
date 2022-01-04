@@ -27,8 +27,8 @@ When a package is contained inside another package, we need to go through the ou
 // This makes the code in this file belong to the package "a.b.c", which should similarly be in a 
 // folder called "c", inside a folder called "b", inside a folder called "a"
 package a.b.c;
-// The AnotherThing class is part of the a.b.c package
-public class AnotherThing
+// This Thing class is part of the a.b.c package (the other Thing is still in the example package)
+public class Thing
 {
     // ...
 }
@@ -36,12 +36,12 @@ public class AnotherThing
 ```java
 // Java
 package other;
-// This tells the compiler to look in package a.b.c for the AnotherThing class
-import a.b.c.AnotherThing;
-import example.Thing;
+// This tells the compiler to look in package a.b.c for the Thing class, so we don't get mixed up
+// with example.Thing
+import a.b.c.Thing;
 
-new AnotherThing();
-new Thing();
+new Thing(); // This will create an a.b.c.Thing
+new example.Thing(); // We can also still create example.Things by specifying the package path
 ```
 # Further reading
 [What Is a Package? (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/concepts/package.html)
