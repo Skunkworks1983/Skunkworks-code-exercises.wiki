@@ -35,7 +35,7 @@ Each [[block]] has its own scope. Things that are declared within a [[block]] ex
 Most things that use [[blocks|Block]] will follow these rules, including [[control flow]] statements and [[functions|Function]]. Scopes inside of blocks are referred to as "local," and things belonging to a local scope are said to be "local to" it.
 
 # Classes
-Most [[class declarations|Declaration#Class]] don't happen inside of a block, so these [[classes|Class]] exist in the "global" scope, which everything else in the program is inside of. Creating an [[object]] also creates a new scope where the [[member variables|Variable#Member variables]] and [[methods|Method]] in the [[object's|Object]] [[class]] exist, and this scope is tied to the [[object]].
+Most [[class declarations|Declaration#Class]] don't happen inside of a block, so these [[classes|Class]] exist in the "global" scope, which everything else in the program is inside of. Creating an [[object]] also creates a new scope where the [[member variables|Variable#Member variables]] and [[methods|Method]] from the [[object's|Object]] [[class]] exist, and this scope is tied to the [[object]].
 ```java
 // Java
 // The following two classes have a variable and a method with the same names, which is allowed because they exist in
