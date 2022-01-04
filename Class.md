@@ -32,7 +32,7 @@ public class Example
 ```
 
 # Constructors
-A constructor is a special type of [[method]] that creates an instance of its class (i.e. an [[object]] of the class's [[type]]). Constructors must be called with the [[new]] [[keyword]] and can't be called on [[objects|Object]] like other [[methods|Method]]. Constructors always have the same name as their class. Their [[declarations|Declaration#Functions]] don't include [[return types|Return]] and their [[bodies|Function#Body]] don't include [[return]] statements because they always [[return]] an object of their own [[type]]. A constructor that takes no [[parameters|Variable#Parameters and arguments]] is called a "default constructor;" every class that doesn't [[define|Definition]] any constructors will implicitly have a default constructor.
+A constructor is a special type of [[method]] that creates an instance of its class (i.e. an [[object]] of the class's [[type]]). In Java, constructors must be called with the [[new]] [[keyword]] and can't be called on [[objects|Object]] like other [[methods|Method]]. Constructors always have the same name as their class. Their [[declarations|Declaration#Functions]] don't include [[return types|Return]] and their [[bodies|Function#Body]] don't include [[return]] statements because they always [[return]] an object of their own [[type]]. A constructor that takes no [[parameters|Variable#Parameters and arguments]] is called a "default constructor;" every class that doesn't [[define|Definition]] any constructors will implicitly have a default constructor.
 
 ```java
 // Java
