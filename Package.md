@@ -37,7 +37,7 @@ public class Thing
 // Java
 package other;
 // This tells the compiler to look in package a.b.c for the Thing class, so we don't get mixed up
-// with example.Thing
+// with the other Thing class from the example package
 import a.b.c.Thing;
 
 new Thing(); // This will create an a.b.c.Thing
