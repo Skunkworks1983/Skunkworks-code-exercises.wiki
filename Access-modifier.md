@@ -3,6 +3,7 @@ Access modifiers are [[keywords|Keyword]] that let programmers control where the
 1. The `public` modifier makes its target accessible everywhere.
 2. The `private` modifier makes its target accessible only within the same [[class]].
 3. The `protected` modifier makes its target accessible within the same [[class]] and any [[child classes|Inheritance]].
+
 When no access modifier is used, the default level of access is called "package-private," which means that anything in the same [[package]] can access it.
 ```java
 // Java
