@@ -3,6 +3,8 @@ A function is a way to reuse or generalize a set of instructions; it's a way to 
 * function signature (also called a "function prototype" or "function interface"): this contains all of the information you need to correctly call the function, and is set by the programmer at [[declaration]]
 * function body: this contains the code that is run when the function is called, and is set by the programmer at [[definition]]
 
+A function that is part of a [[class]] is called a [[method]].
+
 # Signature
 The signature is like a contract that explains to callers what to expect when [[calling the function|Function call]]. The signature is made up of three parts:
 * name (or "identifier"): a way to refer to the function; set at [[declaration]] and used when [[defining|Definition#Function]] and [[calling the function|Function call]]
