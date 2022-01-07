@@ -4,8 +4,8 @@ If-else statements are [[control flow]] statements that let our code make a sing
 ```java
 // Java
 // This if statement will always execute its body because the conditional is the literal value "true"
-if(true)
-{
+if(true) // The part in parentheses is the conditional...
+{ // ... and this block forms the body
     System.out.println("Yes!");
 }
 
