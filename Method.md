@@ -55,3 +55,6 @@ example.methodA();
 // This is illegal because, although we have a MethodScopeExample object, methodB() is private
 example.methodB();
 ```
+
+# Further reading
+[Defining Methods (Java Tutorials)](https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html)
