@@ -5,6 +5,7 @@ Definition is when user-created things are given values by the programmer. Anyth
 [[Variables|Variable]] are defined by assigning a value of the correct [[type]] to them; this is most often done using the assignment-equals ("=") operator. The first time this is done for a certain variable is called the "initialization" of the variable. When a variable is assigned a value, it stores the given value at its [[address|Pointer]] in [[memory]]. The variable will evaluate to its assigned value until its assigned value changes or it stops existing (i.e. goes out of [[scope]]).
 
 ```c++
+// C++/Java
 // This declares an integer called "a", then defines it as 1. "a" can only be defined after it is declared.
 int a; 
 a = 1;
@@ -23,6 +24,7 @@ a = add(1, 2); // If add() is a function that adds two integers together, a will
 [[Functions|Function]] are defined by giving them a body. The body needs to be preceded by the function prototype for the [[compiler]] to know which function is being defined. A function must be defined in order to be [[called|Function Call]], but only the declaration needs to happen chronologically before any [[calls|Function call]].
 
 ```c++
+// C++/Java
 // This declares a function called "add", then defines it.
 int add(int x, int y); // This is a declaration
 
@@ -36,6 +38,7 @@ int add(int x, int y) // This is a definition, although if add() hadn't already 
 [[Classes|Class]] are defined by declaring all of their [[member variables|Variable#Member variables]] and [[methods|Method]] inside of a [[block]]. A class definition says what data all instances of the class have. In C++, [[class definitions|Class#Definition]] don't necessarily need to define all [[members|Variable#Member variable]] and [[methods|Method]], but they can, and the [[members|Variable#Member variables]] and [[methods|Method]] must be defined [[at some point|Source File]]. In Java, [[class definitions|Class#Definition]] must contain [[declarations|Declaration]] of all [[member variables|Variable#Member variables]] and definitions of all [[methods|Method]].
 
 ```c++
+// C++
 // This defines a class called "ExampleClass", which contains an integer called "a", a constructor,
 // and a method called "add".
 // Note that the member variable a, the constructor, and add() are not defined here, only declared.
