@@ -42,6 +42,7 @@ int add(int x, int y) // This is a definition, although if add() hadn't already 
 // This defines a class called "ExampleClass", which contains an integer called "a", a constructor,
 // and a method called "add".
 // Note that the member variable a, the constructor, and add() are not defined here, only declared.
+// The lack of method definitions is what makes this class definition invalid in Java.
 class ExampleClass
 {
     int a;
