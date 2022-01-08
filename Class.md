@@ -2,7 +2,7 @@
 A class is custom [[data type|Type]] that programmers can create and use in their programs. Classes are made up of state information (as [[member variables|Variable#Member variables]]) and behaviors (as [[methods|Method]]). A class is a [[generalized way of describing|Abstraction]] a certain kind of thing, and the actual things that classes describe are called [[objects|Object]]. As an example, `Person` could be a class that describes what people are in terms of their states and behaviors, and you--as an individual--would be an [[object]] of the `Person` [[type]]. We use classes when we need to combine multiple pieces of information of different [[types|Type]] into a single entity and do some [[self-contained work|Abstraction]] with that information. In Java, all code has to be inside of a class definition except for [[package]] statements, [[import]] statements, and class definitions themselves.
 
 # Definition
-A class is defined using a [[block]], similar to a [[function]]; everything inside of the [[block]] is part of the class definition. In Java, all non-[[abstract]] [[methods|Method]] declared in the class definition must also have a definition attached.
+A class is defined using a [[block]], similar to a [[function]]; everything inside of the [[block]] is part of the class definition. In Java, all [[methods|Method]] declared in the class definition must also have their definitions attached, unless they are [[abstract]].
 
 ```java
 // Java
