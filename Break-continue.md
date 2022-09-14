@@ -43,7 +43,8 @@ void countTo10WithSkip(int toSkip)
         // ... but skip the number specified by the toSkip argument
         if(i == toSkip)
         {
-            // when the continue statement runs, we go back up to the loop conditional as if we had reached the end of the loop body
+            // when the continue statement runs, we go back up to the loop conditional as if we had reached
+            // the end of the loop body
             continue;
         }
         // we won't reach this line when i == toSkip because the continue statement will cause it to be skipped
