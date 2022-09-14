@@ -7,15 +7,15 @@ The `break` statement is useful when there might be an unusual condition that wa
 ```java
 // Java
 
-// This function prints the numbers 1 through 10, or stops at the number specified by stopAt
-void countTo10Until(int stopAt)
+// This function prints the numbers 1 through 10, or stops if the number is divisible by stopFactor
+void countTo10Until(int stopFactor)
 {
-    // Loop from 1 to 10...
+    // Count with i from 1 to 10...
     for(int i = 1; i <= 10; i++)
     {
         System.out.println(i);
-        // ... but stop at the number specified by the stopAt argument
-        if(i == stopAt)
+        // ... but stop if i is divisible by the stopFactor argument
+        if(i % stopFactor == 0)
         {
             // when this break statement runs, we immediately exit the loop...
             break;
